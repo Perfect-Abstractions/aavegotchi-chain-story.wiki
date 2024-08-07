@@ -11,3 +11,5 @@ The story is about an Aavegotchi or Aavegotchis and their adventures.
 Aavegotchis are adorable digital ghosts, the spirits of liquidated yield farmers, brought to life in a gaming world. Find out more about Aavegotchis here: https://www.aavegotchi.com/
 
 # How it Starts
+
+
