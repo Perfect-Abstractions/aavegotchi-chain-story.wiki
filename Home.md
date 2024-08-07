@@ -1,1 +1,3 @@
-# Welcome to the aavegotchi-chain-story wiki!
+Welcome to the Aavegotchi Chain Story wiki!
+
+
