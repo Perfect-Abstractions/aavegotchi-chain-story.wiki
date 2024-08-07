@@ -34,7 +34,7 @@ At the beginning there is only one winning story part and one author so the GLTR
 
 # Round 1
 
-## Seven Day Story Part Submission Period
+### Seven Day Story Part Submission Period
 
 After the first story part, explained above, is selected and published the first round of submissions and voting begins. Round 1, as well as all rounds, start with a 7-day submission period. In this period anyone (except past winning authors) can submit any number of versions of the next part of the story that they would like to submit, using the same form shown earlier.
 
@@ -42,7 +42,7 @@ Each story part submission requires providing an amount of GLTR that will be tra
 
 During the 7-day submission period people can edit their submission data.
 
-## Seven Day Voting Period
+### Seven Day Voting Period
 
 When the 7-day story part submission period ends the voting period begins. The voting period continues for 7 days or until all past winning authors vote. 
 
