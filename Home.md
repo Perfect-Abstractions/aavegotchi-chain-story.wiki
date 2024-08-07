@@ -1,4 +1,4 @@
-# Overview
+# Aavegotchi Chain Story
 
 It’s not a cryptocurrency, it’s not an NFT, it’s not a token. It is a chain story contract.
 
