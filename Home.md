@@ -52,6 +52,16 @@ Past winning authors are identified by the blockchain addresses used to submit s
 
 The GLTR from the winning story part submission is divided among existing published authors and the new author. In this case there is one past published author and the new author so the GLTR is divided into two and allocated to both authors as voting power.
 
+# Round 2
+
+Round 2 works exactly the same as round 1 except now there are two past winning authors and they can both vote on new story part submissions. And the GLTR from the round 2 winning story part submission is divided into 3 and allocated to the two past winning authors and the new winning author.
+
+
+# Round 3
+
+Round 3 works exactly the same as round 1 and round 2 except now there are three past winning authors that can vote on new story part submissions. And the GLTR from the round 3 winning story part submission is divided into 4 and allocated to the three past winning authors and the new winning author.
+
+The pattern repeats for all other rounds.
 
 
 
