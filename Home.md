@@ -14,4 +14,5 @@ Aavegotchis are adorable digital ghosts, the spirits of liquidated yield farmers
 
 # How it Starts
 
+In the beginning there are no past authors who can vote on new story parts from new authors. So to jump start the story there will be a 7-day submission period where anyone can submit their version of the very beginning of the story.
 
