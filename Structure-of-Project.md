@@ -27,7 +27,7 @@ In the future we will need the following roles. Please contact us to let us know
 * Project management
 * Other roles
 
-When Nick Mudge is done writing core functionality we need a smart contract developer to help write documentation, review code, and write tests that test the smart contracts.
+When Nick Mudge is done writing core smart contract functionality we need a smart contract developer to help write documentation, review code, and write tests that test the smart contracts.
 
 We will need more web developers for additional websites for the project.
 
