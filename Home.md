@@ -67,4 +67,13 @@ The pattern repeats for all other rounds.
 
 There are no rules except for the rules enforced by the smart contract. Asking "What are the rules?" or "Wow does this work?" is the same as asking how the smart contract works. The smart contract will likely be a [Single Cut Diamond](https://eip2535diamonds.substack.com/i/40130380/different-kinds-of-diamonds), which means it will be an immutable smart contract that cannot be changed. The only admin permission in the contract is to adjust the minimum GLTR required for submitting story part submissions.
 
+# Removing GLTR
+
+GLTR from a winning story part submissions stays in the contract and is allocated equally to existing published authors and the new author.
+
+The GLTR from story part submissions that did not win can be returned to their authors after the voting period for their round ends.
+
+The source of voting power for winning/published authors is GLTR that has been allocated to them in the contract. Winning/published authors can withdraw some or all of their allocated GLTR, but by doing so they reduce their voting power. There is no way to increase voting power other than to become a winning/published author and accumulating it over future rounds.
+
+
 
