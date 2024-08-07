@@ -56,7 +56,7 @@ The GLTR from the winning story part submission is divided among existing publis
 
 # Round 2
 
-Round 2 works exactly the same as round 1 except now there are two past winning authors and they can both vote on new story part submissions. And the GLTR from the round 2 winning story part submission is divided into 3 and allocated to the two past winning authors and the new winning author.
+Round 2 works exactly the same as round 1 except now there are two past winning authors and they can both vote on new story part submissions. The submission with the highest vote score wins. And the GLTR from the round 2 winning story part submission is divided into 3 and allocated to the two past winning authors and the new winning author.
 
 
 # Round 3
