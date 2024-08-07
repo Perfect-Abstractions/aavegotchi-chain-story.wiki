@@ -10,11 +10,11 @@ The idea is to create a continuing story by new authors using a smart contract. 
 
 The story is about an Aavegotchi or Aavegotchis and their adventures.
 
-Aavegotchis are adorable digital ghosts, the spirits of liquidated yield farmers, brought to life in a gaming world. Find out more about Aavegotchis here: https://www.aavegotchi.com/
+Aavegotchis are adorable digital ghosts, the spirits of liquidated yield farmers. Find out more about Aavegotchis here: https://www.aavegotchi.com/
 
 # How it Starts
 
-In the beginning there are no past authors who can vote on new story parts from new authors. So to jump start the story there will be a 7-day submission period where anyone can submit their version of the very beginning of the story.
+In the beginning there are no past authors who can vote on new story parts from new authors. So to jump start the story there will be a 7-day submission period where anyone can submit their version of the very beginning of the story. There can be many submissions from different people.
 
 You will submit a form like this:
 
@@ -22,4 +22,4 @@ You will submit a form like this:
 
 Notice that the last form field has you supply an amount of GLTR.  GLTR is an ERC20 token on the Polygon blockchain. It is rewarded to people providing liquidity for Aavegotchi's currencies. 
 
-Because there are no past authors to vote on the very first story part, the amount of GLTR supplied with a submission will determine which story part.
+Because there are no past authors to vote on the very first story part, the amount of GLTR supplied with a submission will determine which story part is selected and published as the beginning of the story. The story part submission with the most GLTR wins.
