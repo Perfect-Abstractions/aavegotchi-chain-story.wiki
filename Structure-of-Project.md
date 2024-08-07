@@ -19,6 +19,16 @@ We will also need a graphics designer to depict the chain story as it unfolds.
 
 If you are a good UI designer and graphics designer and are interested in contributing to this project, please contact Nick Mudge.
 
-# Roles We Will Need 
+# Roles We Will Need
+In the future we will need the following roles. Please contact us to let us know you are interested in helping in these ways:
 
-# Roles We C
+* Web developers
+* Smart contract development
+* Project management
+* Other roles
+
+When Nick Mudge is done writing core functionality we need a smart contract developer to help write documentation, review code, and write tests that test the smart contracts.
+
+We will need more web developers for additional websites for the project.
+
+
