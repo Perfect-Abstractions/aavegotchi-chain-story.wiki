@@ -34,4 +34,4 @@ At the beginning there is only one winning story part and one author so the GLTR
 
 # Round 1
 
-After 
+After the first story part is selected and published the first round of submissions and voting begins. Round 1, as well as all rounds, start with a 7-day submission period. In this period 
