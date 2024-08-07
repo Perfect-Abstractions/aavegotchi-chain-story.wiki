@@ -69,7 +69,7 @@ There are no rules except for the rules enforced by the smart contract. Asking "
 
 # Removing GLTR
 
-GLTR from a winning story part submissions stays in the contract and is allocated equally to existing published authors and the new author.
+GLTR from a winning story part submissions stays in the contract and is allocated equally to existing published authors and the winning new author.
 
 The GLTR from story part submissions that did not win can be returned to their authors after the voting period for their round ends.
 
