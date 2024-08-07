@@ -16,3 +16,10 @@ Aavegotchis are adorable digital ghosts, the spirits of liquidated yield farmers
 
 In the beginning there are no past authors who can vote on new story parts from new authors. So to jump start the story there will be a 7-day submission period where anyone can submit their version of the very beginning of the story.
 
+You will submit a form like this:
+
+[[/images/submitform.png|Submit Form]]
+
+Notice that the last form field has you supply and amount of GLTR.  GLTR is an ERC20 token on the Polygon blockchain. It is rewarded to people providing liquidity for Aavegotchi's currencies. 
+
+Because there are no past authors to vote on the very first story part, the amount of GLTR supplied with a submission will determine which story part.
