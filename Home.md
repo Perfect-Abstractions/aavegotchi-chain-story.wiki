@@ -20,6 +20,12 @@ You will submit a form like this:
 
 [[/images/submitform.png|Submit Form]]
 
-Notice that the last form field has you supply an amount of [GLTR](https://www.coingecko.com/en/coins/gax-liquidity-token-reward).  GLTR is an ERC20 token on the Polygon blockchain. It is rewarded to people providing liquidity for Aavegotchi's currencies. 
+Notice that the last form field has you supply an amount of [GLTR](https://www.coingecko.com/en/coins/gax-liquidity-token-reward).  GLTR is an ERC20 token on the Polygon blockchain. It is rewarded to people providing liquidity for Aavegotchi's currencies. When you submit the form all the data in the form fields and the amount of GLTR you supply are transferred into the smart contract.
 
-Because there are no past authors to vote on the very first story part, the amount of GLTR supplied with a submission will determine which story part is selected and published as the beginning of the story. The story part submission with the most GLTR wins.
+Because there are no past authors to vote on the very first story part, the amount of GLTR supplied with a submission will determine which story part is selected and published as the beginning of the story. The submission with the most GLTR wins.
+
+Authors of story part submissions that did not win can withdraw the GLTR they submitted with their story part.
+
+
+
+After the 7-day submission period is over and 
