@@ -82,7 +82,7 @@ The source of voting power for winning/published authors is GLTR that has been a
 
 Anyone, at anytime, can supply the last story part, which is the end of the story, and pay 50 million USDC to convert the whole story into an NFT that they buyer now owns. The smart contract includes a function to execute this functionality which can be called from the project website or in other ways.
 
-When the story is purchased all the GLTR used for voting power is frozen in the contract and it is no longer possible to submit new story parts. The 50 million USDC is allocated proportionately to all past winning/published authors based on how much voting power they have. Past wining/published authors can withdraw their portion of the 50 million USDC.
+When the story is purchased all the GLTR used for voting power is frozen in the contract and it is no longer possible to submit new story parts. The 50 million USDC is allocated proportionately to all past winning/published authors based on how much voting power they have. Past winning/published authors can withdraw their portion of the 50 million USDC.
 
 Let's create a great piece of art!
 
