@@ -88,7 +88,7 @@ Let's create a great project!
 
 # Help
 
-We are looking for all kinds of help from all kinds of contributors.  See the [Contributors](/Contributors) page.
+We are looking for all kinds of help from all kinds of contributors.  See the [Contributors](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/wiki/Contributors) page.
 
 
 
