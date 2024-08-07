@@ -48,6 +48,8 @@ When the 7-day story part submission period ends the voting period begins. The v
 
 Past winning authors vote on new story part submissions using the GLTR they have accumulated from past rounds. Since this is round one there is only one past author, so he/she votes on the winning story part submission and that one wins. The winning story part is added to the chronological list of winning story parts in the smart contract and is published on our website.
 
+The past winning/published authors evaluate the story part submissions based on their quality and how much GLTR is offered. The quality of the story is important because the project is likely to grow faster and attract more people with a good story.
+
 Past winning authors are identified by the blockchain addresses used to submit story parts that won and are published.
 
 The GLTR from the winning story part submission is divided among existing published authors and the new author. In this case there is one past published author and the new author so the GLTR is divided into two and allocated to both authors as voting power.
