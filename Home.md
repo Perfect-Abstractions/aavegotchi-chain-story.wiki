@@ -38,7 +38,7 @@ At the beginning there is only one winning story part and one author so the GLTR
 
 After the first story part, explained above, is selected and published the first round of submissions and voting begins. Round 1, as well as all rounds, start with a 7-day submission period. In this period anyone (except past winning authors) can submit any number of versions of the next part of the story that they would like to submit, using the same form shown earlier.
 
-Each story part submission requires providing an amount of GLTR that will be transferred along with all the story part data into the smart contract. There is GLTR minimum required which is 50,000,000 GLTR, which is currently worth $66.50 USD.
+Each story part submission requires providing an amount of GLTR that will be transferred along with all the story part data into the smart contract. There is a GLTR minimum required which is 50,000,000 GLTR, which is currently worth $66.50 USD.
 
 During the 7-day submission period people can edit their submission data.
 
