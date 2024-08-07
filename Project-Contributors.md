@@ -1,6 +1,6 @@
 # Volunteer Basis
 
-People working on this project are working on volunteer basis. Nobody, including the founders of the project Nick Mudge and Jacob Homanics, are paid by the project. We hope that the project is interesting enough or offers something for people to want to help make it. It is our project but it can be your project too.
+People working on this project are working on volunteer basis. Nobody, including the founders of the project Nick Mudge and Jacob Homanics, are paid by the project. We hope that the project is interesting enough or offers something for people to want to help it. It is our project but it can be your project too.
 
 # Current Active Contributors
 
