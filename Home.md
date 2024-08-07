@@ -44,7 +44,7 @@ During the 7-day submission period people can edit their submission data.
 
 ## Seven Day Voting Period
 
-When the 7-day story part submission period ends the voting period begins. The voting period continues 7 days or until all past winning authors vote. 
+When the 7-day story part submission period ends the voting period begins. The voting period continues for 7 days or until all past winning authors vote. 
 
 Past winning authors vote on new story part submissions using the GLTR they have accumulated from past rounds. Since this is round one there is only one past author, so he/she votes on the winning story part submission and that one wins. The winning story part is added to the chronological list of winning story parts in the smart contract and is published on our website.
 
