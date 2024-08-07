@@ -84,7 +84,7 @@ Anyone, at anytime, can supply the last story part, which is the end of the stor
 
 When the story is purchased all the GLTR used for voting power is frozen in the contract and it is no longer possible to submit new story parts. The 50 million USDC is allocated proportionately to all past winning/published authors based on how much voting power they have. Past winning/published authors can withdraw their portion of the 50 million USDC.
 
-Let's create a great piece of art!
+Let's create a great project!
 
  
 
