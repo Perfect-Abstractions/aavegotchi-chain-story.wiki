@@ -28,7 +28,9 @@ Authors of story part submissions that did not win can withdraw the GLTR they su
 
 # GLTR is Voting Power
 
-The GLTR from a winning story part is divided among past published authors, including the new author that just won, and is used as voting power for future story part submissions. At the beginning there is only one winning story part and one author so the GLTR the author submitted becomes his/her voting power. The GLTR from the next winning author is divided in two and given to the first and second authors in the smart contract as voting power. The GLTR from the 3rd winning author is divided into 3 and given to the first three winning authors as voting power. This pattern continues with each round of submissions.
+The GLTR from a winning story part is divided among past published authors, including the new author that just won, and is used as voting power for future story part submissions. 
+
+At the beginning there is only one winning story part and one author so the GLTR the author submitted becomes his/her voting power. The GLTR from the next winning author is divided in two and given to the first and second authors in the smart contract as voting power. The GLTR from the 3rd winning author is divided into 3 and given to the first three winning authors as voting power. This pattern continues with each round of submissions.
 
 # Round 1
 
