@@ -65,7 +65,7 @@ The pattern repeats for all other rounds.
 
 # What Are The Rules?
 
-There are no rules except for the rules enforced by the smart contract. Asking "What are the rules?" or "Wow does this work?" is the same as asking how the smart contract works. The smart contract will likely be a [Single Cut Diamond](https://eip2535diamonds.substack.com/i/40130380/different-kinds-of-diamonds), which means it will be an immutable smart contract that cannot be changed. The only admin permission in the contract is to adjust the minimum GLTR required for submitting story part submissions.
+There are no rules except for the rules enforced by the smart contract. Asking "What are the rules?" or "How does this work?" is the same as asking how the smart contract works. The smart contract will likely be a [Single Cut Diamond](https://eip2535diamonds.substack.com/i/40130380/different-kinds-of-diamonds), which means it will be an immutable smart contract that cannot be changed. The only admin permission in the contract is to adjust the minimum GLTR required for submitting story part submissions.
 
 # Removing GLTR
 
