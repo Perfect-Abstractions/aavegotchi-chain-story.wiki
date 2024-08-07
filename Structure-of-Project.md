@@ -14,7 +14,7 @@ All of us can help contribute useful ideas and share information about the proje
 
 * UI designer and graphics designer for the website.
 
-We are currently in need of a good UI designer and graphics designer to help our website look good and make it as easy and usable as possible.
+We are currently in need of one or more good UI designers and graphics designers to help our website look good and make it as easy and usable as possible.
 We will also need a graphics designer to depict the chain story as it unfolds.
 
 If you are a good UI designer and graphics designer and are interested in contributing to this project, please contact Nick Mudge.
