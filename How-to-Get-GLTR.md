@@ -1,0 +1,15 @@
+[GLTR](https://www.coingecko.com/en/coins/gax-liquidity-token-reward) is an ERC20 token on the Polygon blockchain. It is rewarded to people providing liquidity for Aavegotchi's currencies. Here is how to get it:
+
+1. First get some USDC.
+
+2. Send it to the Polygon blockchain. If your USDC is on Ethereum the [Polygon bridge](https://portal.polygon.technology/bridge) can be used to bridge it to Polygon.
+
+3. Make sure your wallet software is connected to Polygon Network.
+
+4. Go to https://quickswap.exchange
+
+5. Go to the Swap functionality in Quickswap: https://quickswap.exchange/#/swap
+
+6. Swap USDC for USDC.e. You should be able to swap USDC for USDC.e at the same price, i.e. 1 USDC = 1 USDC.e. If not then do this swap using Uniswap. USDC.e is the old version of USDC before Circle added their own version of USDC to Polygon.
+
+7. In Quickswap, swap USDC.e for GLTR. It is also possible to trade USDC.e for GHST and then trade GHST for GLTR.
