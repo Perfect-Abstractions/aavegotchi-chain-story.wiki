@@ -1,4 +1,4 @@
-[GLTR](https://www.coingecko.com/en/coins/gax-liquidity-token-reward) is an ERC20 token on the Polygon blockchain. It is rewarded to people providing liquidity for Aavegotchi's currencies. Here is how to get it:
+[GLTR](https://www.coingecko.com/en/coins/gax-liquidity-token-reward) is an ERC20 token on the Polygon blockchain that has been in use by Aavegotchi since 2022. It is rewarded to people providing liquidity for Aavegotchi's currencies. Here is how to get it:
 
 1. First get some USDC.
 
@@ -13,3 +13,9 @@
 6. Swap USDC for USDC.e. You should be able to swap USDC for USDC.e at the same price, i.e. 1 USDC = 1 USDC.e. If not then do this swap using Uniswap. USDC.e is the old version of USDC before Circle added their own version of USDC to Polygon.
 
 7. In Quickswap, swap USDC.e for GLTR. It is also possible to trade USDC.e for GHST and then trade GHST for GLTR.
+
+More information about GLTR can be found at these links:
+* [$GLTR: Fast-Track Your Gotchiverse Upgrades](https://blog.aavegotchi.com/gltr-spending-live/)
+* 
+
+
