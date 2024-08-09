@@ -1,3 +1,5 @@
+[GLTR](https://www.coingecko.com/en/coins/gax-liquidity-token-reward) is an ERC20 token on the Polygon blockchain. It is rewarded to people providing liquidity for Aavegotchi's currencies. Here is how to get it:
+
 1. First get some USDC.
 
 2. Send it to the Polygon blockchain. If your USDC is on Ethereum the [Polygon bridge](https://portal.polygon.technology/bridge) can be used to bridge it to Polygon.
