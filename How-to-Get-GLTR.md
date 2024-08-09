@@ -1,5 +1,6 @@
+GLTR is an ERC20 token on the Polygon blockchain that has been in use by Aavegotchi since 2022. It is rewarded to people providing liquidity for Aavegotchi's currencies. Here is how to get it: 
+
 [[/images/gltr.gif|GLTR]]
-GLTR is an ERC20 token on the Polygon blockchain that has been in use by Aavegotchi since 2022. It is rewarded to people providing liquidity for Aavegotchi's currencies. Here is how to get it:
 
 1. First get some USDC.
 
