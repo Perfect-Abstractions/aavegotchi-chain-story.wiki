@@ -13,6 +13,7 @@ All of us can help contribute useful ideas and share information about the proje
 # Roles We Need Now
 
 * UI designer and graphics designer for the website.
+* Marketing/Promoting
 
 We are currently in need of one or more good UI designers and graphics designers to help our website look good and make it as easy and usable as possible.
 We will also need a graphics designer to depict the chain story as it unfolds.
@@ -31,4 +32,5 @@ When Nick Mudge is done writing core smart contract functionality we need a smar
 
 We will need more web developers for additional websites for the project.
 
+If you are interested in contributing then please fill out the form at this link: https://forms.gle/VjAPBPK1a7WSjSWJA
 
