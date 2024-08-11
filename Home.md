@@ -90,6 +90,7 @@ Let's create a great project!
 
 We are looking for all kinds of help from all kinds of contributors.  See the [Contributors](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/wiki/Contributors) page.
 
+# Subscribe
 
-
+If you would like to be updated about the project then subscribe to updates here: https://stats.sender.net/forms/aOVkBe/view
 
