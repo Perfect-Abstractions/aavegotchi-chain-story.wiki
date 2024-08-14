@@ -1,4 +1,4 @@
-Here is what we are trying to do:
+Here is what we are doing:
 
 1. Create an Aavegotchi story that is read by as many people possible.
 2. Create the largest and most committed community possible.
