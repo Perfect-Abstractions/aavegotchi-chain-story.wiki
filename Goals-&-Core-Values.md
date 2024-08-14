@@ -21,4 +21,6 @@ Most people don't know what an Aavegotchi is. The beginning of the story should 
 
 ## 2. Create the largest and most committed community possible.
 
+You are part of this project. Anyone that has communication with some aspect of this project is part of the project.
 
+How do we form the largest and most committed community possible?  
