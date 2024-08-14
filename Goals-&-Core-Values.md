@@ -5,9 +5,7 @@ Here is what we are doing:
 
 ## 1. Create an Avegotchi story that is read by as many people possible.
 
-We want to create a story that many, many people want to read because they find it interesting and possibly for many reasons. For example they might find it inspirational, entertaining, strange, familiar, heartwarming, disastrous, funny, etc.
-
-What story do you think most people would like to read?
+What story do you think most people want to read and share with others?
 
 ### To Be Read It Has To Be Understood
 
