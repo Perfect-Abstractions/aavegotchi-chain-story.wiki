@@ -17,6 +17,7 @@ It is **very** important that the story can be understood by the average person 
 
 A person can't understanding something written or it is hard to read because there are words in it that the person doesn't know the meaning of. So it is important not to use words in the story that the average person does not know the meaning of, unless those words are very well defined or explained in some way earlier in the story. 
 
+Most people don't know what an Aavegotchi is. The beginning of the story should use some master story writing to give the reader an understanding or beginning understanding of what an Aavegotchi is without using other words the reader doesn't know or that are not also well defined. How to begin this story in a way that gives the reader some understanding of what an Aavegotchi is and leaves the reader wanting to know more?
 
 ## 2. Create the largest and most committed community possible.
 
