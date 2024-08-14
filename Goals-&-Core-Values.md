@@ -15,7 +15,9 @@ We should ask ourselves the above two questions when we are writing a story part
 
 It is **very** important that the story can be understood by the average person that understands English. People don't want to read a story they can't understand or that is hard to read. They want to read a story that is **easy** to read and **pleasurable** to read.
 
-The main reason people can't understand something written or it is hard to read is because there are words it in that the person doesn't know.
+People can't understanding something written or it is hard to read because there are words in it that the person doesn't know the meaning of.
+
+
 
 
 
