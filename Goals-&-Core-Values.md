@@ -18,9 +18,6 @@ It is **very** important that the story can be understood by the average person 
 A person can't understanding something written or it is hard to read because there are words in it that the person doesn't know the meaning of.
 
 
-
-
-
-3. Create the largest and most committed community possible.
+## 2. Create the largest and most committed community possible.
 
 
