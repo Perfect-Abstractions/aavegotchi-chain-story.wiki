@@ -1,7 +1,7 @@
 Here is what we are doing:
 
-1. Create an Aavegotchi story that is read by as many people possible.
-2. Create the largest and most committed community possible.
+1. Creating an Aavegotchi story that is read by as many people possible.
+2. Creating the largest and most committed community possible.
 
 ## 1. Create an Avegotchi story that is read by as many people possible.
 
