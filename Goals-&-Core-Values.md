@@ -7,7 +7,7 @@ Here is what we are doing:
 
 What story do you want to read? ([discussion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/4#discussion-7052958))
 
-What story do you think most people want to read and share with others? ([disscusion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/3#discussion-7052871))
+What story do you think most people want to read and share with others? ([discussion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/3#discussion-7052871))
 
 We should ask ourselves the above two questions when we are writing a story part or voting on story parts.
 
