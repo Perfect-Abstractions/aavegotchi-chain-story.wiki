@@ -9,7 +9,7 @@ What story do you want to read?
 
 What story do you think most people want to read and share with others?
 
-These are the questions we should ask ourselves when we are writing a story part or voting on story parts.
+We should ask ourselves the above two questions when we are writing a story part or voting on story parts.
 
 ### To Be Read It Has To Be Understood
 
