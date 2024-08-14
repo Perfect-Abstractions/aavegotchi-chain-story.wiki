@@ -13,7 +13,7 @@ We should ask ourselves the above two questions when we are writing a story part
 
 ### To Be Read It Has To Be Understood
 
-It is **very** important that the story can be understood by the average person that understands English. People don't want to read a story they can't understand or that is hard to read. They want to read a story that is **easy** to read and that is **pleasurable** to read.
+It is **very** important that the story can be understood by the average person that understands English. People don't want to read a story they can't understand or that is hard to read. They want to read a story that is **easy** to read and **pleasurable** to read.
 
 The main reason people can't understand something written or it is hard to read is because there are words it in that the person doesn't know.
 
