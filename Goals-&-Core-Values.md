@@ -3,8 +3,6 @@ Here is what we are doing:
 1. Creating an Aavegotchi story that is read by as many people possible.
 2. Creating the largest and most committed community possible.
 
-([discussion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/5)]
-
 ## 1. Creating an Avegotchi story that is read by as many people possible.
 
 What story do you want to read? ([discussion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/4#discussion-7052958))
@@ -26,3 +24,5 @@ Most people don't know what an Aavegotchi is. The beginning of the story should 
 You are part of this project. Anyone that has communication with some aspect of this project is part of the project.
 
 How do we form the largest and most committed community possible?  
+
+I am interested in your input here: ([discussion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/5))
