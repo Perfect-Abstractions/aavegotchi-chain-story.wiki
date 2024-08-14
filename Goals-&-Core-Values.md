@@ -5,9 +5,9 @@ Here is what we are doing:
 
 ## 1. Creating an Avegotchi story that is read by as many people possible.
 
-What story do you want to read?
+What story do you want to read? ([discussion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/4#discussion-7052958))
 
-What story do you think most people want to read and share with others?
+What story do you think most people want to read and share with others? ([disscusion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/3#discussion-7052871))
 
 We should ask ourselves the above two questions when we are writing a story part or voting on story parts.
 
