@@ -5,7 +5,11 @@ Here is what we are doing:
 
 ## 1. Create an Avegotchi story that is read by as many people possible.
 
+What story do you want to read?
+
 What story do you think most people want to read and share with others?
+
+These are the questions we should ask ourselves when we are writing a story part or voting on story parts.
 
 ### To Be Read It Has To Be Understood
 
