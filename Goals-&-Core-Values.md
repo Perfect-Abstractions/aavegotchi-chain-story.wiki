@@ -19,7 +19,7 @@ A person can't understanding something written or it is hard to read because the
 
 Most people don't know what an Aavegotchi is. The beginning of the story should use some master story writing to give the reader an understanding or beginning understanding of what an Aavegotchi is without using other words the reader doesn't know or that are not also well defined. How to begin this story in a way that gives the reader some understanding of what an Aavegotchi is and leaves the reader wanting to know more? How to give understanding while drawing the reader into the story?
 
-## 2. Create the largest and most committed community possible.
+## 2. Creating the largest and most committed community possible.
 
 You are part of this project. Anyone that has communication with some aspect of this project is part of the project.
 
