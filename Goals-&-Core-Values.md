@@ -3,7 +3,7 @@ Here is what we are doing:
 1. Creating an Aavegotchi story that is read by as many people possible.
 2. Creating the largest and most committed community possible.
 
-# 1. Creating an Avegotchi story that is read by as many people possible.
+## 1. Creating an Avegotchi story that is read by as many people possible.
 
 What story do you want to read? ([discussion](https://github.com/Perfect-Abstractions/aavegotchi-chain-story/discussions/4#discussion-7052958))
 
@@ -18,6 +18,6 @@ It is **very** important that the story can be understood by the average person 
 A person can't understanding something written or it is hard to read because there are words in it that the person doesn't know the meaning of.
 
 
-# 2. Create the largest and most committed community possible.
+## 2. Create the largest and most committed community possible.
 
 
